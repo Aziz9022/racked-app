@@ -1,0 +1,6 @@
+{
+  "name": "Racked",
+  "description": "An offline-first, highly aesthetic workout logging application with local persistence and workout scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
